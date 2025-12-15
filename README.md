@@ -42,7 +42,7 @@ The game features:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/react-sudoku.git
+git clone https://github.com/sentient01/react-sudoku.git
 cd react-sudoku
 ```
 
