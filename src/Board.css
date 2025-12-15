@@ -1,0 +1,22 @@
+.board {
+  display: inline-block;
+  border: 3px solid #333;
+  background-color: #333;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.board-row {
+  display: flex;
+}
+
+.board-row.thick-border-bottom .cell-wrapper {
+  border-bottom: 2px solid #333;
+}
+
+.cell-wrapper {
+  position: relative;
+}
+
+.cell-wrapper.thick-border-right .cell {
+  border-right: 2px solid #333;
+}
